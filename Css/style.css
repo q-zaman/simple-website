@@ -1,0 +1,80 @@
+*{
+    font-family: "Poppins", sans-serif;
+}
+
+.gradient-background {
+  background: linear-gradient(300deg,rgb(0, 255, 255),rgb(170, 76, 211),rgb(244, 239, 106));
+  background-size: 180% 180%;
+  animation: gradient-animation 18s ease infinite;
+}
+
+@keyframes gradient-animation {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.feature-sec{
+  min-height: 300px;
+}
+
+.header-main{
+  min-height: 80vh;
+}
+
+.sec-3{
+  min-height: 300px;
+  background-color: rgb(240, 240, 239);
+}
+
+.logo-list{
+  margin-top: 70px;
+}
+
+.price-table{
+  min-height: 75vh;
+}
+
+.logo-img{
+  max-width: 50px;
+}
+
+.btn2:hover{
+  background-color: grey !important;
+  color: black !important;
+}
+
+.footer-card{
+  min-height: 50vh;
+}
+
+    .my-divider {
+        border: none; 
+        border-top: 1px solid #ccc; 
+        margin: 20px 0; 
+    }
+
+
+    .footer-card {
+  background: linear-gradient(300deg,rgb(163, 248, 248),rgb(214, 153, 241),rgb(228, 245, 134));
+  background-size: 180% 180%;
+  animation: gradient-animation 18s ease infinite;
+}
+
+@keyframes gradient-animation {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
